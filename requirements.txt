@@ -1,0 +1,13 @@
+# drone-doc
+
+# This project currently uses only the Python standard library.
+
+#
+
+# Third-party dependencies will be added here as the project grows.
+
+#
+
+# Python version:
+
+# Python 3.12+
